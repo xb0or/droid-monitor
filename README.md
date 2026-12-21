@@ -1,5 +1,7 @@
 # Droid Monitor
 
+[![License: MIT-ODS-1.0](https://img.shields.io/badge/License-MIT--ODS--1.0-4D6BFE?style=flat)](./LICENSE)
+
 Factory AI Droid 余额监控和智能切换工具
 
 ## 功能特性
@@ -81,6 +83,6 @@ A: 点击"刷新余额"按钮手动更新，或检查 API Key 是否有效。
 
 ## 许可证
 
-MIT License
+本项目采用 [MIT-ODS-1.0](./LICENSE)（MIT Only DeepSeek License）发布，完整条款见 [LICENSE](./LICENSE)，中文参考译文见 [LICENSE.zh-CN.md](./LICENSE.zh-CN.md)。
 
 
